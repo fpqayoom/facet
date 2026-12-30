@@ -1,0 +1,2 @@
+glide_words.txt: derived from the wordfreq project (https://github.com/rspeer/wordfreq) data, CC BY-SA 4.0.
+Filtered to lowercase English words with profanity removed.
